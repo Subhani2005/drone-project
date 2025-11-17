@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>VyomGarud — UAV Systems</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: #111219;
+            font-family: "Poppins", sans-serif;
+            color: white;
+        }
+        
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        h1, h2, h3, h4 {
+            margin: 0;
+        }
+
+        a { text-decoration: none; }
+
+        .orange { color: #ff7b00; }
+
+        .hero {
+            background: #1b1f23;
+            padding: 60px;
+            margin-top: 40px;
+            border-radius: 16px;
+            border: 1px solid #2a2f35;
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 40px;
+        }
+
+        .hero-left { flex: 1; }
+        .hero-left p { color: #ccc; }
+
+        .hero-buttons a {
+            padding: 12px 24px;
+            border-radius: 8px;
+            margin-right: 10px;
+            display: inline-block;
+            font-weight: 600;
+        }
+
+        .btn-orange {
+            background: #ff7b00;
+            color: black;
+        }
+
+        .btn-outline {
+            border: 1px solid #666;
+            color: #ccc;
+        }
+        .section {
+            margin-top: 70px;
+        }
+        .section p {
+            color: #ccc;
+            max-width: 800px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 25px;
+        }
+
+        .card {
+            background: #1b1f23;
+            padding: 20px;
+            border-radius: 14px;
+            border: 1px solid #2a2f35;
+            transition: all 0.3s ease;
+        }
+
+        .card:hover, 
+        .highlight-box:hover{
+            transform :translateY(-9px) scale(1.03);
+            box-shadow: 0 3px 5px rgb(152, 148, 148);
+        }
+
+        .card small {
+            background: #333;
+            padding: 4px 8px;
+            border-radius: 4px;
+        }
+
+        .card p { color: #ccc; }
+
+        .highlight-box {
+            background: #1b1f23;
+            padding: 20px;
+            border-radius: 14px;
+            border: 1px solid #2a2f35;
+            transition: all 0.3s ease;
+        }
+
+        .about-info{
+            width: 100%;
+        }
+
+        footer {
+            margin-top: 60px;
+            padding: 50px 0;
+            background: #1b1f23;
+            border-top: 1px solid #2b2f35;
+        }
+
+        form input, form textarea {
+            width: 100%;
+            background: transparent;
+            border: 1px solid #444;
+            padding: 10px;
+            border-radius: 6px;
+            color: white;
+            margin-top: 6px;
+        }
+
+        form button {
+            background: #ff7b00;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 6px;
+            color: black;
+            font-weight: bold;
+            margin-top: 10px;
+            cursor: pointer;
+        }
+
+        .status-msg { margin-top: 8px; }
+
+        @media (max-width: 768px) {
+            .hero { padding: 30px; }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <section class="hero">
+            <div class="hero-left">
+                <p class="orange">VyomGarud</p>
+                <h1 style="font-size: 42px; font-weight: 800;">Precision UAV systems for mission‑critical autonomy</h1>
+                <p style="margin-top: 10px;">Military‑grade drones engineered for endurance, secure autonomy and high‑reliability operations.</p>
+
+                <div class="hero-buttons" style="margin-top: 20px;">
+                    <a href="#contact" class="btn-orange">Request Demo</a>
+                    <a href="#products" class="btn-outline">Our Capabilities</a>
+                </div>
+            </div>
+
+            <div class="hero-right">
+                <img src="https://www.bing.com/th/id/OIP.vzlQpCNbi8dUsXKfcvOCtgHaE2?w=247&h=211&c=8&rs=1&qlt=90&o=6&dpr=1.3&pid=3.1&rm=2" style="border-radius: 14px;width: 350px; border: 1px solid #333;" />
+            </div>
+        </section>
+
+        <section class="section" id="about">
+            <h2 class="orange">About</h2>
+            <p class="about-info"> VyomGarud is committed to advancing aerospace innovation by designing and deploying next‑generation unmanned aerial vehicles (UAVs) tailored for defense, surveillance,
+                emergency response, and industrial intelligence. Our systems are engineered with a
+                mission‑first mindset, ensuring reliability even in high‑risk environments.
+          
+            
+                With a strong focus on endurance, accuracy, and secure autonomous operation, our UAVs
+                combine rugged airframes, redundant avionics, and real‑time data transmission
+                capabilities. Every platform undergoes rigorous testing to ensure optimal performance
+                in extreme weather, complex terrains, and long‑duration missions.
+           
+            
+                We collaborate closely with defense forces, research institutions, and private
+                organizations to provide highly customizable UAV solutions. Our goal is to empower
+                operators with intelligent aerial tools that enhance situational awareness, improve
+                operational efficiency, and enable safer decision‑making.
+            </p>
+        </section>
+
+        <section class="section" id="products">
+            <h2 class="orange">Capabilities & Products</h2>
+            <p>Selected offerings designed for operational reliability.</p>
+
+            <div class="grid">
+                <div class="card">
+                    <h3>Endurance Recon Platform <small>v1.0</small></h3>
+                    <p>Multi‑sensor payloads, secure link, 10+ hour endurance.</p>
+                </div>
+                <div class="card">
+                    <h3>Tactical Delivery Unit <small>v1.0</small></h3>
+                    <p>Precision payload release, safety interlocks.</p>
+                </div>
+                <div class="card">
+                    <h3>Autonomy Suite <small>v1.0</small></h3>
+                    <p>Autonomous flight, navigation, obstacle avoidance.</p>
+                </div>
+                <div class="card">
+                    <h3>Ground Control Station <small>v1.0</small></h3>
+                    <p>Encrypted telemetry dashboard console.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2 class="orange">Highlights</h2>
+            <div class="grid">
+                <div class="highlight-box">
+                    <h3>Redundant Systems</h3>
+                    <p>Fault‑tolerant avionics & power systems.</p>
+                </div>
+                <div class="highlight-box">
+                    <h3>Secure Communications</h3>
+                    <p>End‑to‑end encrypted telemetry & control.</p>
+                </div>
+                <div class="highlight-box">
+                    <h3>Scalable Autonomy</h3>
+                    <p>From semi‑assisted to fully autonomous missions.</p>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <footer id="contact">
+        <div class="container">
+            <h2 style="font-size: 26px;">Contact VyomGarud</h2>
+            <p style="color: #ccc; max-width: 700px;">For demos, partnerships or procurement, drop a message (form captures details in frontend only).</p>
+
+            <form id="contactForm" style="margin-top: 20px; max-width: 450px;">
+                <label>Name</label>
+                <input type="text" id="name" placeholder="Enter Your Name......"/>
+
+                <label style="margin-top: 10px;">Email</label>
+                <input type="email" id="email" placeholder="exampl@gmail.com" />
+
+                <label style="margin-top: 10px;">Message</label>
+                <textarea id="message" placeholder="Enter Message....." rows="4"></textarea>
+
+                <button type="submit">Send Message</button>
+                <div class="status-msg" id="status"></div>
+            </form>
+
+            <p style="color:#777; margin-top: 20px;">© 2025 VyomGarud. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById("contactForm").addEventListener("submit", function(e) {
+            e.preventDefault();
+
+            const name = document.getElementById("name").value.trim();
+            const email = document.getElementById("email").value.trim();
+            const message = document.getElementById("message").value.trim();
+            const status = document.getElementById("status");
+
+            if (!name || !email || !message) {
+                status.style.color = "#ff4d4d";
+                status.textContent = "Please fill all fields.";
+                return;
+            }
+
+            status.style.color = "#4dff88";
+            status.textContent = "Message stored (frontend only).";
+
+            document.getElementById("contactForm").reset();
+        });
+    </script>
+
+</body>
+</html>
+
